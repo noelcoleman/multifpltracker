@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Kinsky,Antonín Kinský,Spurs,GKP,2,23,4.5,1,False,False,1
+Gabriel,Gabriel dos Santos Magalhães,Arsenal,DEF,8,35,7.9,2,False,False,1
+Hall,Lewis Hall,Newcastle,DEF,4,35,5.3,3,False,False,1
+Thomas,Bobby Thomas,Coventry City,DEF,3,31,4.0,4,False,False,1
+B.Fernandes,Bruno Borges Fernandes,Man Utd,MID,1,33,11.8,5,False,True,1
+Mbeumo,Bryan Mbeumo,Man Utd,MID,8,41,7.8,6,False,False,1
+Stach,Anton Stach,Leeds,MID,2,31,6.0,7,False,False,1
+Slater,Regan Slater,Hull City,MID,1,18,4.5,8,False,False,1
+Haaland,Erling Haaland,Man City,FWD,13,58,15.7,9,True,False,2
+João Pedro,João Pedro Junqueira de Jesus,Chelsea,FWD,2,47,7.9,10,False,False,1
+Calvert-Lewin,Dominic Calvert-Lewin,Leeds,FWD,9,33,6.1,11,False,False,1
+Dubravka,Martin Dubravka,Spurs,GKP,0,0,4.0,12,False,False,0
+Mosquera,Cristhian Mosquera,Arsenal,DEF,0,12,5.2,13,False,False,0
+Greaves,Jacob Greaves,Ipswich Town,DEF,1,4,3.9,14,False,False,0
+I.Sangaré,Ibrahim Sangaré,Nott'm Forest,MID,1,6,4.8,15,False,False,0

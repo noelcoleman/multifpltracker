@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- 1. Update the title below -->
+<title>Gameweek 6 — FPL Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pitch-purple:#37003c;
+    --pitch-purple-2:#4d0a56;
+    --pitch-purple-3:#5e1268;
+    --pitch-green:#00ff85;
+    --pitch-cyan:#04f5ff;
+    --ink:#f4eef7;
+    --ink-dim:#c6b3cf;
+    --ink-faint:#8d7797;
+    --line:rgba(255,255,255,0.12);
+    --danger:#ff5c72;
+    --gold:#e8c15a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--pitch-purple);
+    background-image:
+      radial-gradient(circle at 15% 0%, var(--pitch-purple-3) 0%, transparent 55%),
+      radial-gradient(circle at 100% 30%, var(--pitch-purple-2) 0%, transparent 45%);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    padding:28px 20px 60px;
+  }
+  .wrap{max-width:720px;margin:0 auto;}
+
+  /* top nav */
+  .nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:32px;
+    padding-bottom:16px;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-brand{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:700;
+    font-size:18px;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    color:var(--ink);
+    text-decoration:none;
+  }
+  .nav-brand span{color:var(--pitch-green);}
+  .nav-right{display:flex;gap:10px;align-items:center;}
+  .nav-link{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:0.4px;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:9px 15px;
+    border-radius:8px;
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+  }
+  .nav-link.primary{
+    color:var(--pitch-purple);
+    background:var(--pitch-green);
+  }
+  .nav-link.primary:hover{
+    transform:translateY(-1px);
+    box-shadow:0 4px 14px rgba(0,255,133,0.25);
+  }
+  .nav-link.ghost{
+    color:var(--ink-dim);
+    border:1px solid var(--line);
+  }
+  .nav-link.ghost:hover{
+    color:var(--ink);
+    border-color:rgba(255,255,255,0.3);
+  }
+  .nav-link svg{width:13px;height:13px;}
+
+  /* post meta + title */
+  .post-meta{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Rajdhani',sans-serif;
+    font-weight:600;
+    font-size:12.5px;
+    letter-spacing:0.4px;
+    text-transform:uppercase;
+    color:var(--pitch-cyan);
+    margin-bottom:10px;
+  }
+  .post-meta .dot{color:var(--ink-faint);}
+  .post-meta .date{color:var(--ink-faint);text-transform:none;letter-spacing:0;font-weight:500;}
+  h1{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:700;
+    font-size:32px;
+    letter-spacing:0.3px;
+    margin:0 0 22px;
+    line-height:1.15;
+  }
+  h1 span{color:var(--pitch-green);}
+
+  /* article body */
+  article{font-size:15.5px;line-height:1.7;color:var(--ink-dim);}
+  article h2{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:700;
+    font-size:19px;
+    letter-spacing:0.3px;
+    color:var(--ink);
+    text-transform:uppercase;
+    margin:32px 0 12px;
+  }
+  article p{margin:0 0 16px;}
+  article strong{color:var(--ink);}
+  article a{color:var(--pitch-green);}
+
+  /* stat pills — for quick GW numbers */
+  .stat-row{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 28px;}
+  .stat-pill{
+    background:rgba(255,255,255,0.04);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:10px 16px;
+    min-width:110px;
+  }
+  .stat-pill .label{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:600;
+    font-size:10.5px;
+    letter-spacing:0.4px;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    margin-bottom:3px;
+  }
+  .stat-pill .value{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:700;
+    font-size:20px;
+    color:var(--pitch-green);
+  }
+
+  /* pull quote / callout for a manager's move */
+  .callout{
+    border-left:3px solid var(--pitch-green);
+    background:rgba(0,255,133,0.06);
+    border-radius:0 10px 10px 0;
+    padding:14px 18px;
+    margin:22px 0;
+    font-size:14.5px;
+    color:var(--ink);
+  }
+  .callout .who{
+    font-family:'Rajdhani',sans-serif;
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:0.4px;
+    text-transform:uppercase;
+    color:var(--pitch-cyan);
+    display:block;
+    margin-bottom:4px;
+  }
+
+  .footer-nav{
+    display:flex;
+    justify-content:space-between;
+    margin-top:44px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+    font-family:'Rajdhani',sans-serif;
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:0.3px;
+    text-transform:uppercase;
+  }
+  .footer-nav a{color:var(--ink-dim);text-decoration:none;}
+  .footer-nav a:hover{color:var(--pitch-green);}
+
+  @media (max-width:600px){
+    h1{font-size:24px;}
+    .nav-link span.label{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="nav">
+    <a class="nav-brand" href="../index.html">FPL <span>Tracker</span></a>
+    <div class="nav-right">
+      <a class="nav-link ghost" href="../index.html"><span class="label">All posts</span></a>
+      <a class="nav-link primary" href="../fpl_tracker_dashboard.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18.7 8 12 14.7l-3.5-3.5L3 16.5"/></svg>
+        <span class="label">Live tracker</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 2. Update meta: gameweek number and the date you're publishing -->
+  <div class="post-meta">
+    <span>Gameweek 8</span>
+    <span class="dot">&bull;</span>
+    <span class="date">October 26, 2026</span>
+  </div>
+
+  <!-- 3. Update the headline -->
+  <h1>Gameweek 8: <span>Dont stop til you get enough.</span></h1>
+
+  <!-- 4. Optional: quick stat pills for the week — duplicate/remove as needed -->
+
+  <!-- 5. Write the post body below. Duplicate <h2>/<p> blocks as needed. -->
+  <article>
+  <p>So we're now on week 4 where the managers know their relative place among the 3. We have two teams tied on points and one lagging very far behind. </p>
+    
+    <h2>The prompt</H2>
+    <p>This week we have changed the prompt, in order for the managers to find their position within the competition:</p>
+    <p><div class="callout">
+      <span class="who">prompt</span>
+This is your players' points from gameweek 7 as a CSV.
+
+Standings after gameweek 8:
+<p></p>
+<table>
+  <tr>
+    <th>Team</th>
+    <th>GWX Points</th>
+    <th>Total Points</th>
+  </tr>
+  <tr>
+    <td>ChatGPT</td>
+    <td>[X]</td>
+    <td>[X]</td>
+  </tr>
+    <tr>
+    <td>Claude</td>
+    <td>[X]</td>
+    <td>[X]</td>
+  </tr>
+    <tr>
+    <td>Copilot</td>
+    <td>[X]</td>
+    <td>[X]</td>
+  </tr>
+</table>
+<p></p>
+You are [Team]. You are currently [n] of 3.
+
+How would you prepare going into the next gameweek? </div>
+    <p>And then I track any further responses to allow the AI itself to make the decisions.</p>
+
+
+    <h2>Claude</h2>
+    <p>Not a week for big hits according to Claude, opting to fix one smaller issue of Joao Pedro (CHE) who is currently injured, replacing him with Jackson (AVL), with him scoring more than a few goals so far this season. Perhaps only being 17 points behind ChatGPT this is the move which can help Claude Beat It. 
+
+    <h2>ChatGPT</h2>
+    <p>ChatGPT was pretty thrilled with it's performance this week, pulling safely into first place. However it too also opted to move in Jackson (AVL) in place of the injured Jaoa Pedro (CHE). So perhaps the advantage that Claude thinks it's getting with it's move may not be as big as it thinks.I am drawn by it's obsession with keeping Mbeumo (MUN) but prompting it to ask why would be considered leading it and helping it with or leading decisions so unless it tells me otherwise, he stays. </p>
+    
+    <h2>Copilot</h2>
+    <p>Copilot are you okay? Tell us, are you okay? Bottom of the table and it's slipping away. Copilot are you okay? Can you hear us, are you okay? Eighty eight points behind, theres no prompt to save the day. However unlike a Speed Demon it had a very poor week, calling it a disaster. However the move it made to replace Akpom (IPS) with Thomas-Asante (COV) was even more puzzling. Opting to keep the injured Szoboszlai (LIV) and Mitoma (BHA) meaning it'll likely score low again this week.</p>
+      <p>Apoligies for the tortured Michael Jackson puns. We're starting to see clear gaps opening up with ChatGPT moving ahead of Claude and Copilot being left 88 points behind first place.</p>
+    </article>
+
+  <div class="footer-nav">
+    <a href="../index.html">&larr; All posts</a>
+    <a href="../fpl_tracker_dashboard.html">Live tracker &rarr;</a>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Verbruggen,Bart Verbruggen,Brighton,GKP,2,40,4.6,1,False,False,1
+Van Hecke,Jan Paul van Hecke,Spurs,DEF,7,38,4.9,2,False,False,1
+Dunk,Lewis Dunk,Brighton,DEF,1,30,4.5,3,False,False,1
+Thomas,Bobby Thomas,Coventry City,DEF,1,32,4.0,4,False,False,1
+Rogers,Morgan Rogers,Chelsea,MID,1,41,8.0,5,False,False,1
+Barkley,Ross Barkley,Aston Villa,MID,1,13,5.0,6,False,False,1
+Gibbs-White,Morgan Gibbs-White,Nott'm Forest,MID,2,32,7.9,7,False,False,1
+Szoboszlai,Dominik Szoboszlai,Liverpool,MID,0,21,6.7,8,False,False,1
+Haaland,Erling Haaland,Man City,FWD,8,66,15.7,9,True,False,2
+João Pedro,João Pedro Junqueira de Jesus,Chelsea,FWD,0,47,7.9,10,False,True,1
+Akpom,Chuba Akpom,Ipswich Town,FWD,1,10,5.0,11,False,False,1
+Pickford,Jordan Pickford,Everton,GKP,1,29,5.5,12,False,False,0
+Mitoma,Mitoma Kaoru,Brighton,MID,0,0,5.9,13,False,False,0
+Aina,Ola Aina,Nott'm Forest,DEF,0,8,4.3,14,False,False,0
+Gusto,Malo Gusto,Chelsea,DEF,0,5,4.8,15,False,False,0

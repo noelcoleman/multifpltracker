@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Verbruggen,Bart Verbruggen,Brighton,GKP,11,51,4.6,1,False,False,1
+Aina,Ola Aina,Nott'm Forest,DEF,1,9,4.2,2,False,False,1
+Van Hecke,Jan Paul van Hecke,Spurs,DEF,15,53,5.0,3,False,False,1
+Dunk,Lewis Dunk,Brighton,DEF,6,36,4.5,4,False,False,1
+Gusto,Malo Gusto,Chelsea,DEF,1,6,4.8,5,False,False,1
+Rogers,Morgan Rogers,Chelsea,MID,9,50,8.2,6,False,False,1
+Barkley,Ross Barkley,Aston Villa,MID,1,14,5.0,7,False,False,1
+Gibbs-White,Morgan Gibbs-White,Nott'm Forest,MID,2,34,7.9,8,False,False,1
+Szoboszlai,Dominik Szoboszlai,Liverpool,MID,1,22,6.7,9,False,False,1
+Haaland,Erling Haaland,Man City,FWD,2,68,15.8,10,True,False,2
+Thomas-Asante,Brandon Thomas-Asante,Coventry City,FWD,1,22,5.0,11,False,False,1
+Pickford,Jordan Pickford,Everton,GKP,7,36,5.5,12,False,False,0
+Mitoma,Mitoma Kaoru,Brighton,MID,0,0,5.9,13,False,False,0
+Thomas,Bobby Thomas,Coventry City,DEF,0,32,4.0,14,False,False,0
+João Pedro,João Pedro Junqueira de Jesus,Chelsea,FWD,0,47,7.7,15,False,True,0

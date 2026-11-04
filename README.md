@@ -50,6 +50,12 @@ The three entry IDs map to teams like this (set in
 
 ## Weekly process
 
+**Shortcut:** `python weekly_helper.py` opens a local page (http://127.0.0.1:8765)
+that walks through the steps below with buttons. It pulls each team's GW numbers
+from the FPL API as rows ready to paste into the sheet, checks the sheet has them,
+runs the fetch/build scripts, creates the blog post plus its homepage card, and
+commits and pushes. It only listens on your own machine. Press Ctrl+C to stop it.
+
 Do this after each gameweek's FPL deadline has passed and scores have locked:
 
 1. **Update the Google Sheet.**

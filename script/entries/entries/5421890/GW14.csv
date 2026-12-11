@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Verbruggen,Bart Verbruggen,Brighton,GKP,9,80,4.8,1,False,False,1
+Van Hecke,Jan Paul van Hecke,Spurs,DEF,2,72,5.3,2,False,False,1
+Thomas,Bobby Thomas,Coventry City,DEF,1,45,4.0,3,False,False,1
+Gusto,Malo Gusto,Chelsea,DEF,1,11,4.7,4,False,False,1
+Rogers,Morgan Rogers,Chelsea,MID,3,64,8.0,5,False,False,1
+Mbeumo,Bryan Mbeumo,Man Utd,MID,2,54,7.7,6,False,True,1
+Szoboszlai,Dominik Szoboszlai,Liverpool,MID,2,52,6.9,7,False,False,1
+Gibbs-White,Morgan Gibbs-White,Nott'm Forest,MID,3,65,8.0,8,False,False,1
+Delap,Liam Delap,Nott'm Forest,FWD,0,35,5.3,9,False,False,1
+Haaland,Erling Haaland,Man City,FWD,6,95,15.8,10,True,False,2
+Thomas-Asante,Brandon Thomas-Asante,Coventry City,FWD,2,43,5.0,11,False,False,1
+Pickford,Jordan Pickford,Everton,GKP,2,45,5.5,12,False,False,0
+Dunk,Lewis Dunk,Brighton,DEF,0,42,4.5,13,False,False,0
+Aina,Ola Aina,Nott'm Forest,DEF,0,10,4.1,14,False,False,0
+Mitoma,Mitoma Kaoru,Brighton,MID,0,0,5.9,15,False,False,0

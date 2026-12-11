@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Kinsky,Antonín Kinský,Spurs,GKP,3,59,4.5,1,False,False,1
+Gabriel,Gabriel dos Santos Magalhães,Arsenal,DEF,10,80,8.2,2,False,False,1
+Hall,Lewis Hall,Newcastle,DEF,2,62,5.2,3,False,False,1
+De Cuyper,Maxim De Cuyper,Brighton,DEF,6,89,5.7,4,False,False,1
+Rogers,Morgan Rogers,Chelsea,MID,3,64,8.0,5,False,False,1
+Mbeumo,Bryan Mbeumo,Man Utd,MID,2,54,7.7,6,False,False,1
+Stach,Anton Stach,Leeds,MID,1,37,5.9,7,False,False,1
+Rudoni,Jack Rudoni,Coventry City,MID,8,69,5.1,8,False,False,1
+Isak,Alexander Isak,Liverpool,FWD,2,72,9.4,9,False,True,1
+Haaland,Erling Haaland,Man City,FWD,6,95,15.8,10,True,False,2
+N.Jackson,Nicolas Jackson,Aston Villa,FWD,1,61,7.1,11,False,False,1
+Dubravka,Martin Dubravka,Spurs,GKP,0,0,3.8,12,False,False,0
+Thomas,Bobby Thomas,Coventry City,DEF,1,45,4.0,13,False,False,0
+I.Sangaré,Ibrahim Sangaré,Nott'm Forest,MID,1,9,4.6,14,False,False,0
+Greaves,Jacob Greaves,Ipswich Town,DEF,1,6,3.8,15,False,False,0

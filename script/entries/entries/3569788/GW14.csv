@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Raya,David Raya Martín,Arsenal,GKP,3,68,6.2,1,False,False,1
+De Cuyper,Maxim De Cuyper,Brighton,DEF,6,89,5.7,2,False,False,1
+Virgil,Virgil van Dijk,Liverpool,DEF,1,56,6.5,3,False,False,1
+Gabriel,Gabriel dos Santos Magalhães,Arsenal,DEF,10,80,8.2,4,False,False,1
+Szoboszlai,Dominik Szoboszlai,Liverpool,MID,2,52,6.9,5,False,False,1
+Wirtz,Florian Wirtz,Liverpool,MID,2,79,8.0,6,True,False,2
+Eze,Eberechi Eze,Arsenal,MID,2,33,6.2,7,False,False,1
+Groß,Pascal Groß,Brighton,MID,3,82,6.4,8,False,False,1
+Haaland,Erling Haaland,Man City,FWD,6,95,15.8,9,False,True,1
+N.Jackson,Nicolas Jackson,Aston Villa,FWD,1,61,7.1,10,False,False,1
+Evanilson,Francisco Evanilson de Lima Barbosa,Bournemouth,FWD,2,78,6.8,11,False,False,1
+Kinsky,Antonín Kinský,Spurs,GKP,3,59,4.5,12,False,False,0
+Mitchell,Tyrick Mitchell,Crystal Palace,DEF,0,36,4.3,13,False,False,0
+Maguire,Harry Maguire,Man Utd,DEF,2,20,4.5,14,False,False,0
+Yates,Ryan Yates,Nott'm Forest,MID,1,16,4.3,15,False,False,0

@@ -1,0 +1,16 @@
+web_name,player,team,position,gw_points,total_points,now_cost_m,squad_position,is_captain,is_vice_captain,multiplier
+Verbruggen,Bart Verbruggen,Brighton,GKP,2,82,4.9,1,False,False,1
+Van Hecke,Jan Paul van Hecke,Spurs,DEF,0,72,5.3,2,False,False,1
+Thomas,Bobby Thomas,Coventry City,DEF,1,46,3.9,3,False,False,1
+Gusto,Malo Gusto,Chelsea,DEF,1,12,4.7,4,False,False,1
+Rogers,Morgan Rogers,Chelsea,MID,10,74,8.0,5,False,False,1
+Mbeumo,Bryan Mbeumo,Man Utd,MID,6,60,7.6,6,False,False,1
+Szoboszlai,Dominik Szoboszlai,Liverpool,MID,3,55,6.9,7,False,False,1
+Gibbs-White,Morgan Gibbs-White,Nott'm Forest,MID,2,67,8.0,8,False,False,1
+Palmer,Cole Palmer,Chelsea,MID,7,65,9.5,9,False,True,1
+Delap,Liam Delap,Nott'm Forest,FWD,11,46,5.3,10,False,False,1
+Haaland,Erling Haaland,Man City,FWD,6,101,15.8,11,True,False,2
+Pickford,Jordan Pickford,Everton,GKP,2,47,5.5,12,False,False,0
+Thomas-Asante,Brandon Thomas-Asante,Coventry City,FWD,2,45,5.0,13,False,False,0
+Dunk,Lewis Dunk,Brighton,DEF,0,42,4.5,14,False,False,0
+Aina,Ola Aina,Nott'm Forest,DEF,0,10,4.1,15,False,False,0
